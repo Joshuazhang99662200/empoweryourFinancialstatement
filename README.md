@@ -1,10 +1,56 @@
-<p align="left">
-  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourFinancialstatement/main/assets/brand/brand-lockup.svg" alt="Empower Your Financial Statement" width="100%">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/brand-lockup-dark.svg" />
+    <img src="assets/brand/brand-lockup.svg" alt="Empower Your Financial Statement" width="760" />
+  </picture>
 </p>
 
-先弄清企业卖什么、怎样收费、如何交付，再按业务实际选择收入与成本方法，逐步建立利润表、资产负债表和现金流量表。适用于经营预算、商业计划、新业务测算和资金需求分析。
+<p align="center">
+  <a href="https://github.com/Joshuazhang99662200/empoweryourFinancialstatement/stargazers"><img src="https://img.shields.io/github/stars/Joshuazhang99662200/empoweryourFinancialstatement?style=flat-square&color=6c805d" alt="GitHub stars" /></a>
+  <img src="https://img.shields.io/badge/Agent%20Skill-financial--statement-6c805d?style=flat-square" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Output-Three%20Statements-6c805d?style=flat-square" alt="Output" />
+  <img src="https://img.shields.io/badge/License-MIT-6c805d?style=flat-square" alt="MIT License" />
+</p>
 
-## 安装
+**从真实商业模式，到一套可调参数、相互勾稽的财务三表。**
+
+面向经营预算、商业计划、新业务测算与资金需求分析的 Agent Skill。先理解企业卖什么、怎样收费、如何交付，再选择收入和成本方法、补齐关键假设，逐步建立利润表、资产负债表和现金流量表。
+
+## 能做什么
+
+- **新业务测算**：围绕实际经营方式识别业务线、数量价格、成本与开业资金。
+- **经营预算与预测**：复用已有历史报表和经营信息，逐步确定可调参数并生成联动三表。
+- **资金需求分析**：识别融资、资本投入、现金缺口与关键经营假设对现金的影响。
+
+## 如何运作
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/modeling-workflow-dark.svg" />
+    <img src="assets/diagrams/modeling-workflow.svg" alt="三表财务预测架构：业务输入、交互建模、三表交付与审计" width="1000" />
+  </picture>
+</p>
+
+Agent 负责理解业务与交互问答、记录参数来源、选择建模方法；随附计算器负责在模板适用范围内执行填参、重算和审计。复杂业务需扩展排表并通过同等勾稽验证，不能为了适应模板改变商业模式。
+
+## 建模方法
+
+1. 根据商业模式拆分业务线，选择数量、单价、成本和产能驱动。
+2. 逐步询问缺失信息，区分历史实际、用户计划、未知项和获得授权的推算。
+3. 接入人员费用、营运资本、资产折旧、税费、融资和现金滚动。
+4. 输出保留公式的三表、输入依据、变更记录和勾稽审计。
+
+| 成本方法 | 主要动因 |
+|---|---|
+| 制造与食品制作 | 材料、工时人工、变动及固定制造费用 |
+| 软件与技术 | 部署、云服务、API/数据、支持与通道费 |
+| 项目服务 | 项目数、人天、人天单价与外采 |
+| 转售 | 采购、物流仓储及其他直接成本 |
+| 毛利率法 | 对应业务收入与明确给定的毛利率 |
+
+方法库包含181个输入字段的映射，以及餐厅堂食与外卖的渠道拆分、平台扣费与回款口径。用户数据保存在本次任务目录，不写入技能资产。
+
+## 开始使用
 
 将整个仓库作为一个 Skill 安装，入口为根目录 `SKILL.md`，界面配置为 `agents/openai.yaml`。
 
@@ -27,23 +73,6 @@ git clone https://github.com/Joshuazhang99662200/empoweryourFinancialstatement.g
 ```
 
 例如：“我准备开一家堂食与外卖兼营的餐厅，帮我逐步测算。”也可以直接提供已有三表与经营参数。已经提供的信息会继续复用。
-
-## 工作方式
-
-1. 根据商业模式拆分业务线，选择数量、单价、成本和产能驱动。
-2. 逐步询问缺失信息，区分历史实际、用户计划、未知项和获得授权的推算。
-3. 接入人员费用、营运资本、资产折旧、税费、融资和现金滚动。
-4. 输出保留公式的三表、输入依据、变更记录和勾稽审计。
-
-| 成本方法 | 主要动因 |
-|---|---|
-| 制造与食品制作 | 材料、工时人工、变动及固定制造费用 |
-| 软件与技术 | 部署、云服务、API/数据、支持与通道费 |
-| 项目服务 | 项目数、人天、人天单价与外采 |
-| 转售 | 采购、物流仓储及其他直接成本 |
-| 毛利率法 | 对应业务收入与明确给定的毛利率 |
-
-方法库包含181个输入字段的映射，以及餐厅堂食与外卖的渠道拆分、平台扣费与回款口径。用户数据保存在本次任务目录，不写入技能资产。
 
 ## 随附计算器
 
@@ -75,7 +104,8 @@ agents/openai.yaml       名称、描述与默认调用提示
 references/              方法库、参数目录和校验口径
 scripts/                 输入、填参、原生重算与审计
 assets/                  空白模板与虚构输入
-assets/brand/            品牌标识与字标
+assets/brand/            圆形品牌标识、浅色与深色字标
+assets/diagrams/         模块化建模架构图
 tests/                   跨平台单元测试
 .github/workflows/ci.yml 自动检查
 ```
@@ -86,4 +116,4 @@ python -m unittest discover -s tests -v
 
 GitHub Actions 检查输入缺失与零值、成本模式冲突、表单覆盖保护、公式写入和业务路由；托管 CI 不运行 Excel COM。原生三表验证应在安装 Excel 的 Windows 环境执行。
 
-MIT License。
+本项目采用 [MIT License](LICENSE)。

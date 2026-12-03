@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-label="财务三表建模架构"><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif}.flow{animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-22}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#afc39c"/></marker></defs><rect width="1000" height="570" rx="12" fill="#181b18"/>
+<text x="20" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">01 / INPUT</text>
+<text x="269" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">02 / AGENT-DRIVEN MODELING</text>
+<text x="775" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">03 / DELIVERY</text>
+<text x="20" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">业务输入</text>
+<rect x="20" y="68" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">自然语言经营计划</text>
+<rect x="20" y="110" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">历史财务与业务资料</text>
+<rect x="20" y="152" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">筹备项目 / 开业计划</text>
+<text x="20" y="216" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">交互与约束</text>
+<rect x="20" y="230" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="250" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">业务线与交付方式</text>
+<rect x="20" y="272" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="292" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">数量、价格与成本</text>
+<rect x="20" y="314" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="334" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">期初资产与融资计划</text>
+<rect x="20" y="356" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="376" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">已有事实与待确认项</text>
+<path d="M202 83.5H226V371.5H202" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 125.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 167.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 245.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 287.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 329.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M226 218H269" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="269" y="38" width="462" height="382" rx="14" fill="#232720" stroke="#edf0e7"/>
+<text x="290" y="69" text-anchor="start" font-size="23" font-weight="650" fill="#edf0e7">Financial Statement</text>
+<text x="710" y="69" text-anchor="end" font-size="12" font-weight="650" fill="#afc39c">SKILL · MIT</text>
+<rect x="287" y="83" width="426" height="119" rx="10" fill="#292e26" stroke="#68745f"/>
+<text x="301" y="106" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">交互建模 · 商业模式路由</text>
+<circle cx="307" cy="127" r="2.8" fill="#afc39c"/>
+<text x="317" y="131" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">理解业务线、定价单位与交付方式</text>
+<circle cx="307" cy="150" r="2.8" fill="#afc39c"/>
+<text x="317" y="154" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">按需提问，登记事实、假设、来源与区间</text>
+<circle cx="307" cy="173" r="2.8" fill="#afc39c"/>
+<text x="317" y="177" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">选择收入驱动与五类成本方法</text>
+<text x="290" y="226" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">成本方法 / ROUTING</text>
+<rect x="287" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="297" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">制造 / 食品</text>
+<text x="297" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">材料 · 人工 · 制造费</text>
+<rect x="432" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="442" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">软件与技术</text>
+<text x="442" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">云 · API · 支持</text>
+<rect x="577" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="587" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">项目服务</text>
+<text x="587" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">项目数 · 人天</text>
+<rect x="287" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="297" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">转售</text>
+<text x="297" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">采购 · 物流</text>
+<rect x="432" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="442" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">毛利率法</text>
+<text x="442" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">收入 × 成本率</text>
+<rect x="577" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="587" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">混合业务</text>
+<text x="587" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">分别路由，再汇总</text>
+<rect x="287" y="360" width="426" height="43" rx="9" fill="#35432e" stroke="#afc39c"/>
+<text x="302" y="386" text-anchor="start" font-size="14" font-weight="400" fill="#edf0e7">三表联动：费用 · 资产负债 · 融资 · 现金滚动</text>
+<path d="M731 218H754" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<text x="775" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">可调参数与联动三表</text>
+<rect x="775" y="68" width="205" height="31" rx="15.5" fill="#35432e" stroke="#afc39c"/>
+<text x="877.5" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">利润表</text>
+<rect x="775" y="110" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">资产负债表</text>
+<rect x="775" y="152" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">现金流量表</text>
+<rect x="775" y="194" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">参数与依据说明</text>
+<rect x="775" y="236" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="256" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">资金缺口与情景</text>
+<path d="M754 83.5H775M754 83.5V251.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 125.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 167.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 209.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<rect x="775" y="302" width="205" height="101" rx="9" fill="#292e26" stroke="#68745f"/>
+<text x="789" y="326" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">原生重算与审计</text>
+<text x="789" y="347" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">草稿 prepare ≠ 已验证</text>
+<text x="789" y="365" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">Windows + Excel</text>
+<text x="789" y="383" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">审计通过后正式交付</text>
+<path d="M500 420V445" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="20" y="445" width="960" height="107" rx="12" fill="none" stroke="#afc39c" stroke-width="1.3" stroke-dasharray="6 5"/>
+<text x="39" y="469" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">04 / VALIDATION &amp; REVIEW</text>
+<text x="39" y="496" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">联动勾稽与经营可行性</text>
+<text x="39" y="521" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">区分缺失与零值；不虚设资本或授信配平。</text>
+<rect x="545" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="592.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">会计恒等式</text>
+<rect x="650" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="697.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">现金滚动</text>
+<rect x="755" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="802.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">容量与成本</text>
+<rect x="860" y="484" width="95" height="31" rx="15.5" fill="#35432e" stroke="#afc39c"/>
+<text x="907.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">审计状态</text>
+<path d="M640 499.5H650" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M745 499.5H755" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M850 499.5H860" fill="none" stroke="#68745f" stroke-width="1.2" />
+<text x="545" y="535" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">修改输入后沿依赖链重算并校验。</text>
+</svg>
