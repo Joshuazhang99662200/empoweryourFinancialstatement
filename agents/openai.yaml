@@ -1,0 +1,4 @@
+interface:
+  display_name: "empoweryourFinancialstatement · 三表财务预测"
+  short_description: "交互了解商业模式，逐步测算收入成本、资金需求并联动生成财务预测三表"
+  default_prompt: "使用 $empoweryourfinancialstatement，先通过交互式问题了解我的业务，再选择建模方法并生成财务预测三表。"

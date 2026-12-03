@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+work/
+outputs/
+*.audit.json
+*.changes.json
+*.engine.json
+~$*
+.DS_Store
