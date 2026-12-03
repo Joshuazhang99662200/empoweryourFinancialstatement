@@ -1,6 +1,8 @@
-# empoweryourFinancialstatement
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourFinancialstatement/main/assets/brand/brand-lockup.svg" alt="Empower Your Financial Statement" width="100%">
+</p>
 
-通过交互式问答了解企业卖什么、如何收费和怎样交付，选择收入与成本方法，逐步建立利润表、资产负债表和现金流量表。适用于经营预算、商业计划、新业务测算和资金需求分析。
+先弄清企业卖什么、怎样收费、如何交付，再按业务实际选择收入与成本方法，逐步建立利润表、资产负债表和现金流量表。适用于经营预算、商业计划、新业务测算和资金需求分析。
 
 ## 安装
 
@@ -73,6 +75,7 @@ agents/openai.yaml       名称、描述与默认调用提示
 references/              方法库、参数目录和校验口径
 scripts/                 输入、填参、原生重算与审计
 assets/                  空白模板与虚构输入
+assets/brand/            品牌标识与字标
 tests/                   跨平台单元测试
 .github/workflows/ci.yml 自动检查
 ```
