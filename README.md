@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/License-MIT-6c805d?style=flat-square" alt="MIT License" />
 </p>
 
+<p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+</p>
+
 **从真实商业模式，到一套可调参数、相互勾稽的财务三表。**
 
 面向经营预算、商业计划、新业务测算与资金需求分析的 Agent Skill。先理解企业卖什么、怎样收费、如何交付，再选择收入和成本方法、补齐关键假设，逐步建立利润表、资产负债表和现金流量表。
